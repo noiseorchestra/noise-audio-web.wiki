@@ -4,4 +4,4 @@ JackD\
 pisound\
 hifiberry\
 Noisehat\
-Microphones\
+Microphone\
