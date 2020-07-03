@@ -6,26 +6,28 @@
 
 ### multi-room
 
-## **RPi**
+## **Autonomous Noise Unit**
 
-### pisound
+### raspberry Pi
 
-### hifiberry
+#### pisound
 
-### other audio HATs
+#### hifiberry
 
-### RPi Metrics
+#### other audio HATs
 
-## **P2P connections**
+#### RPi Metrics
 
-### port-forwarding
+### P2P connections
 
-### UDP hole punching
+#### port-forwarding
 
-### Mesh VPN
+#### UDP hole punching
 
-## RPi controls
+#### Mesh VPN
 
-### The one button
+### RPi controls
 
-### Rotary + OLCD
+#### The one button
+
+#### Rotary + OLCD
