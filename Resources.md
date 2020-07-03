@@ -3,4 +3,5 @@ JackTrip\
 JackD\
 pisound\
 hifiberry\
-etc...
+Noisehat\
+Microphones\
