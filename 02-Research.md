@@ -1,5 +1,9 @@
 ## **Server**
 
+#### Server specs
+
+#### costs
+
 #### JackTrip in Hub Mode
 
 #### panning patch
