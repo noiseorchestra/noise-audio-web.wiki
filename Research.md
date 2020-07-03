@@ -1,4 +1,6 @@
-## **JackTrip Hub Mode**
+## **Server**
+
+### JackTrip in Hub Mode
 
 ### panning patch
 
