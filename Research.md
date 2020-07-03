@@ -1,12 +1,14 @@
 ## **Server**
 
-### JackTrip in Hub Mode
+#### JackTrip in Hub Mode
 
-### panning patch
+#### panning patch
 
-### multi-room
+#### multi-room
 
 ## **Autonomous Noise Unit**
+
+### JackTrip in client mode
 
 ### raspberry Pi
 
