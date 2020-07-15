@@ -1,1 +1,1 @@
-[Latency Test Results](https://github.com/noiseorchestra/noise-audio-web/wiki/Latency-Tests)
+[LATENCY TESTS](https://github.com/noiseorchestra/noise-audio-web/wiki/Latency-Tests)
