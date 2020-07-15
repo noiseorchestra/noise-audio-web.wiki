@@ -1,0 +1,119 @@
+### LAN soundcard tests
+RPi + audio interface <-> RPi + dummy soundcard
+Round trip: 0 miles
+
+Local Area Network
+Ethernet
+Upload speed: ???kbps
+Download speed: ???mbps
+
+RPi 4 + pisound
+RPi 4 + hifiberry DAC + ADC
+
+*[all tests run with queue value of 2]*
+
+| client device | jacktrip settings | stream size | latency |
+| --- | --- | --- |
+| RPi 4 + pisound | 48kHz 256pps q2 mono | 21.334 ms |
+| RPi 4 + pisound | 48kHz 128pps q2 mono | 13.333 ms |
+| RPi 4 + pisound | 48kHz 64pps q2 mono | 6.667 ms |
+| RPi 4 + pisound | 48kHz 32pps q2 mono | 3.333 ms |
+| RPi 4 + hifiberry DAC + ADC | 48kHz 256pps q2 mono | 16.000 ms |
+| RPi 4 + hifiberry DAC + ADC | 48kHz 128pps q2 mono | 8.000 ms |
+| RPi 4 + hifiberry DAC + ADC | 48kHz 64pps q2 mono | 4.000 ms |
+| RPi 4 + hifiberry DAC + ADC | 48kHz 32pps q2 mono | 2.667 ms |
+| RPi 4 + pisound | 96kHz 256pps q2 mono | 8.000 ms |
+| RPi 4 + pisound | 96kHz 128pps q2 mono | 5.333 ms |
+| RPi 4 + pisound | 96kHz 64pps q2 mono | 3.333 ms |
+| RPi 4 + pisound | 96kHz 32pps q2 mono | 1.667 ms |
+| RPi 4 + hifiberry DAC + ADC | 96kHz 256pps q2 mono | 10.667 ms |
+| RPi 4 + hifiberry DAC + ADC | 96kHz 128pps q2 mono | 6.667 ms |
+| RPi 4 + hifiberry DAC + ADC | 96kHz 64pps q2 mono | 2.667 ms |
+| RPi 4 + hifiberry DAC + ADC | 96kHz 32pps q2 mono | 1.333 ms |
+
+### Stream size tests
+
+48kHz 256pps mono: 937kbps \
+48kHz 128pps mono: 1.099mbps \
+48kHz 64pps mono: 1.422mbps \
+48kHz 32pps mono: 2.066mbps \
+
+96kHz 256pps mono: 1.717mbps \
+96kHz 128pps mono: 2.189mbps \
+96kHz 64pps mono: 2.836mbps \
+96kHz 32pps mono: 2.976mbps \
+
+48kHz 256pps stereo: 1.630mbps \
+48kHz 128pps stereo: 1.717mbps \
+48kHz 64pps stereo: 1.890mbps \
+48kHz 32pps stereo: 2.234mbps
+
+### London <-> Surrey
+client <-> Jacktrip hub server
+Round trip: 57 miles
+
+EE ADSL Broadband
+Ethernet
+Upload speed: 980kbps
+Download speed: 2.32mbps
+
+RPi 4 dummy soundcard
+
+| jacktrip settings client | server queue | stream size |latency |
+| --- | --- | --- | --- |
+| 48kHz 256pps q4 mono | q4 | 937kbps | 42.667 ms |
+
+*This was the only setting which produced good audio quality. Anything in stereo returned audio which was tuned down by a semitone and pretty doomy. Anything at 128pps had regular glitches. This would seem to be because all higher settings require more upload bandwidth than this network can provide. This has become our benchmark for "bad ISP".*
+
+### Manchester <-> Surrey*
+client <-> Jacktrip hub server
+Round trip: 434 miles
+
+Virgin ADSL Broadband
+Ethernet
+Upload speed: 9.9mbps \
+Download speed: 73mbps
+
+RPi 4 dummy soundcard
+
+| jacktrip settings client | server queue | stream size |latency |
+| --- | --- | --- | --- |
+| 48kHz 256pps q4 mono | q4 | 937kbps | 48.000 ms |
+| 48kHz 128pps q4 mono | q6 | 1.099mbps | 37.334 ms |
+| 48kHz 64pps q4 mono | q20 | 1.422mbps | 41.333 ms |
+| 48kHz 256pps q4 stereo | q4 | 1.63mbps | 58.667 ms |
+| 48kHz 128pps q8 stereo | q6 | 1.717mbps | 45.333 ms |
+
+### London <-> Surrey*
+client <-> Jacktrip hub server
+Round trip: 57 miles
+
+EE 4G Router
+Ethernet
+Upload speed: ???kbps
+Download speed: ???mbps
+
+RPi 4 dummy soundcard
+
+| jacktrip settings client | server queue | stream size |latency |
+| --- | --- | --- | --- |
+| 48kHz 256pps q12 mono | q8 | 937kbps | 117.333 ms |
+| 48kHz 128pps q28 mono | q16 | 1.099mbps | 125.333 ms |
+| 48kHz 256pps q12 stereo | q8 | 1.63mbps | 122.667 ms |
+| 48kHz 128pps q28 stereo | q16 | 1.717mbps | 128.000 ms |
+
+### Ethernet cable comparrisons
+
+When I first started using jacktrip I was getting some regular clicking and other strange audio defects. After replacing my ethernet cable as well as the cable connecting my router to the BT socket the signal improved greatly. It's definitely worth replacing all cables as a first step if you're experiencing problems with your connection. The images below show a ping test before and after replacing the cables. As you can see the first set with old cables show lots of erratic ping responses, each of these would be audible as an audio glitch when using jacktrip.
+
+#### Old / defective ethernet cables
+[[images/before-bandwidth]]
+[[images/before-ping-manchester]]
+[[images/before-ping-london]]
+
+#### New ethernet cables
+[[images/before-bandwidth]]
+[[images/before-ping-manchester]]
+[[images/before-ping-london]]
+
+*the reason all these trips go to Surrey is that the server running our jacktrip hub is there....
