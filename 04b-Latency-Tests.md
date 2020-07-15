@@ -19,7 +19,7 @@ RPi 4 dummy soundcard
 
 ## Manchester <-> Surrey
 
-[[images/stretford-surrey.png]]
+[[images/manchester-surrey.png]]
 
 Round trip: 434 miles
 
@@ -39,6 +39,8 @@ RPi 4 dummy soundcard
 | 48kHz 128pps q8 stereo | q6 | 1.717mbps | 45.333 ms |
 
 ## London <-> Surrey
+
+[[images/stratford-surrey.png]]
 
 Round trip: 57 miles
 
