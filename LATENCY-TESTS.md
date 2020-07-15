@@ -2,13 +2,9 @@
 **RPi + audio interface <-> RPi + dummy soundcard \
 Round trip: 0 miles**
 
+**Local Area Network with ethernet connection**
+
 These tests are run on a local area network and are for determining the latency which will be produced at different settings and with different hardware before the signal crosses the internet at large. Comparing the pisound and hifiberry soundcards, it looks like they each have different optimal settings (pisound performs better at 96kHz, hifiberry at 48kHz), although overall the hifiberry seems to perform better. You can also see clearly how kHz and pps settings (packets per second) effect the latency.
-
-Local Area Network \
-Ethernet
-
-RPi 4 + pisound \
-RPi 4 + hifiberry DAC + ADC
 
 | client device | jacktrip settings | latency |
 | --- | --- | --- |
@@ -52,11 +48,14 @@ These measurements show how much data is transfered across the network at differ
 48kHz 64pps stereo: 1.890mbps \
 48kHz 32pps stereo: 2.234mbps
 
-## London <-> Surrey*
+# Over the Internet tests
+
+These tests involve sending an audio signal from a client device to server which sends the same audio signal back. You can then listen to the returned audio and judge what deterioration has occurred in transport. Latency is also measured so you can know how long the round trip took. We are renting a relatively inexpensive virtual server (which is physically located in Surrey, UK) and running jacktrip in hubmode. It seems that the server isn't powerful enough to run at high kHz and very low packets per second. At a later point we'll perform peer-2-peer tests too.
+
+## London (client) <-> Surrey (server)
 **Round trip: 57 miles**
 
-**EE ADSL Broadband \
-Ethernet \
+**EE ADSL Broadband with ethernet connection \
 Upload speed: 980kbps \
 Download speed: 2.32mbps**
 
@@ -70,12 +69,11 @@ Download speed: 2.32mbps**
 
 [[images/stratford-surrey.png]]
 
-## Manchester <-> Surrey*
+## Manchester (client) <-> Surrey (server)
 
 **Round trip: 434 miles**
 
-**Virgin ADSL Broadband \
-Ethernet \
+**Virgin ADSL Broadband with ethernet connection \
 Upload speed: 9.9mbps \
 Download speed: 73mbps**
 
@@ -88,19 +86,14 @@ Download speed: 73mbps**
 | 48kHz 64pps q4 mono | q20 | 1.422mbps | 41.333 ms |
 | 48kHz 256pps q4 stereo | q4 | 1.63mbps | 58.667 ms |
 | 48kHz 128pps q8 stereo | q6 | 1.717mbps | 45.333 ms |
-| 96kHz 256pps q6 mono | q10 | 1.717mbps | 37.333 ms |
-| 96kHz 128pps q20 mono | q12 | 2.189mbps | 34.667 ms |
-| 96kHz 256pps q10 stereo | q10 | ???mbps | 45.333 ms |
-| 96kHz 128pps q20 stereo | q14 | ???mbps | 36.000 ms |
 
 [[images/manchester_surrey_manchester.png]]
 
-## London <-> Surrey*
+## London (client) <-> Surrey (server)
 
 **Round trip: 57 miles**
 
-**EE 4G Router \
-Ethernet \
+**EE 4G Router with ethernet connection \
 Upload speed: ???kbps \
 Download speed: ???mbps**
 
