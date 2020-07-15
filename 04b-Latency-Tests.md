@@ -1,5 +1,3 @@
-
-
 ## London <-> Surrey
 
 Round trip: 57 miles
@@ -70,7 +68,7 @@ RPi 4 + hifiberry DAC + ADC
 *[all tests run with queue value of 2]*
 
 | client device | jacktrip settings | stream size | latency |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | RPi 4 + pisound | 48kHz 256pps q2 mono | 937kbps | 21.334 ms |
 | RPi 4 + pisound | 48kHz 128pps q2 mono | 1.099mbps | 13.333 ms |
 | RPi 4 + pisound | 48kHz 64pps q2 mono | 1.422mbps | 6.667 ms |
