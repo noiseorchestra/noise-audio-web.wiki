@@ -1,19 +1,14 @@
 ## LAN soundcard tests
+**RPi + audio interface <-> RPi + dummy soundcard \
+Round trip: 0 miles**
 
 These tests are run on a local area network and are for determining the latency which will be produced at different settings and with different hardware before the signal crosses the internet at large. Comparing the pisound and hifiberry soundcards, it looks like they each have different optimal settings (pisound performs better at 96kHz, hifiberry at 48kHz), although overall the hifiberry seems to perform better. You can also see clearly how kHz and pps settings (packets per second) effect the latency.
-
-[[images/rpi-soundcards.jpg]]
-
-RPi + audio interface <-> RPi + dummy soundcard \
-Round trip: 0 miles
 
 Local Area Network \
 Ethernet
 
 RPi 4 + pisound \
 RPi 4 + hifiberry DAC + ADC
-
-*[all tests run with queue value of 2]*
 
 | client device | jacktrip settings | latency |
 | --- | --- | --- |
@@ -33,6 +28,8 @@ RPi 4 + hifiberry DAC + ADC
 | RPi 4 + hifiberry DAC + ADC | 96kHz 128pps q2 mono | 6.667 ms |
 | RPi 4 + hifiberry DAC + ADC | 96kHz 64pps q2 mono | 2.667 ms |
 | RPi 4 + hifiberry DAC + ADC | 96kHz 32pps q2 mono | 1.333 ms |
+
+[[images/rpi-soundcards.jpg]]
 
 ## Stream size tests
 
@@ -56,17 +53,14 @@ These measurements show how much data is transfered across the network at differ
 48kHz 32pps stereo: 2.234mbps
 
 ## London <-> Surrey*
+**Round trip: 57 miles**
 
-[[images/stratford-surrey.png]]
-
-Round trip: 57 miles
-
-EE ADSL Broadband \
+**EE ADSL Broadband \
 Ethernet \
 Upload speed: 980kbps \
-Download speed: 2.32mbps
+Download speed: 2.32mbps**
 
-RPi 4 dummy soundcard
+**RPi 4 dummy soundcard**
 
 | jacktrip settings client | server queue | stream size |latency |
 | --- | --- | --- | --- |
@@ -74,18 +68,18 @@ RPi 4 dummy soundcard
 
 *This was the only setting which produced good audio quality. Anything in stereo returned audio which was tuned down by a semitone and pretty doomy. Anything at 128pps had regular glitches. This would seem to be because all higher settings require more upload bandwidth than this network can provide. This has become our benchmark for "bad ISP".*
 
+[[images/stratford-surrey.png]]
+
 ## Manchester <-> Surrey*
 
-[[images/manchester_surrey_manchester.png]]
+**Round trip: 434 miles**
 
-Round trip: 434 miles
-
-Virgin ADSL Broadband \
+**Virgin ADSL Broadband \
 Ethernet \
 Upload speed: 9.9mbps \
-Download speed: 73mbps
+Download speed: 73mbps**
 
-RPi 4 dummy soundcard
+**RPi 4 dummy soundcard**
 
 | jacktrip settings client | server queue | stream size |latency |
 | --- | --- | --- | --- |
@@ -99,18 +93,18 @@ RPi 4 dummy soundcard
 | 96kHz 256pps q10 stereo | q10 | ???mbps | 45.333 ms |
 | 96kHz 128pps q20 stereo | q14 | ???mbps | 36.000 ms |
 
+[[images/manchester_surrey_manchester.png]]
+
 ## London <-> Surrey*
 
-[[images/stratford-surrey.png]]
+**Round trip: 57 miles**
 
-Round trip: 57 miles
-
-EE 4G Router \
+**EE 4G Router \
 Ethernet \
 Upload speed: ???kbps \
-Download speed: ???mbps
+Download speed: ???mbps**
 
-RPi 4 dummy soundcard
+**RPi 4 dummy soundcard**
 
 | jacktrip settings client | server queue | stream size |latency |
 | --- | --- | --- | --- |
@@ -118,6 +112,8 @@ RPi 4 dummy soundcard
 | 48kHz 128pps q28 mono | q16 | 1.099mbps | 125.333 ms |
 | 48kHz 256pps q12 stereo | q8 | 1.63mbps | 122.667 ms |
 | 48kHz 128pps q28 stereo | q16 | 1.717mbps | 128.000 ms |
+
+[[images/stratford-surrey.png]]
 
 *\*the reason all these trips go to Surrey is that the server running our jacktrip hub is there....*
 
