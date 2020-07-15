@@ -1,4 +1,9 @@
-### LAN soundcard tests
+## LAN soundcard tests
+
+These tests are run on a local area network so aren't representative of latencies you could acheive aver the internet between remote locations. However it gives us an idea of the latency which will be produced at different settings and with different hardware before cross network latency is included. Comparing the pisound and hifiberry soundcards, it looks like they each have different optimal settings (pisound performs better at 96kHz, hifiberry at 48kHz), although overall the hifiberry seems to perform better.
+
+[[images/rpi-soundcards.png]]
+
 RPi + audio interface <-> RPi + dummy soundcard \
 Round trip: 0 miles
 
@@ -29,7 +34,11 @@ RPi 4 + hifiberry DAC + ADC
 | RPi 4 + hifiberry DAC + ADC | 96kHz 64pps q2 mono | 2.667 ms |
 | RPi 4 + hifiberry DAC + ADC | 96kHz 32pps q2 mono | 1.333 ms |
 
-### Stream size tests
+## Stream size tests
+
+These measurements show how much data is transfered across the network at different settings. If your upload or download bandwidth is limited (because of infrastructure or your internet service provider (ISP)) then these numbers are important to figure out what settings will work for you (see below example of poor bandwidth connection).
+
+[[images/stream-size.png]]
 
 48kHz 256pps mono: 937kbps \
 48kHz 128pps mono: 1.099mbps \
@@ -108,13 +117,14 @@ RPi 4 dummy soundcard
 
 *\*the reason all these trips go to Surrey is that the server running our jacktrip hub is there....*
 
-### Ethernet cable comparrisons
+## Ethernet cable comparrisons
 
 When I first started using jacktrip I was getting some regular clicking and other strange audio defects. After replacing my ethernet cable as well as the cable connecting my router to the BT socket the signal improved greatly. It's definitely worth replacing all cables as a first step if you're experiencing problems with your connection. The images below show a ping test before and after replacing the cables. As you can see the first set with old cables show lots of erratic ping responses, each of these would be audible as an audio glitch when using jacktrip.
 
 ### Old / defective ethernet cables
+
 [[images/before-ping-manchester.png]]
 
 ### New ethernet cables
-[[images/after-ping-manchester.png]]
 
+[[images/after-ping-manchester.png]]
