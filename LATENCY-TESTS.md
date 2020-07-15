@@ -104,14 +104,19 @@ Ethernet \
 Upload speed: ???kbps \
 Download speed: ???mbps**
 
-**RPi 4 dummy soundcard**
+**RPi 4 pisound soundcard**
 
 | jacktrip settings client | server queue | stream size |latency |
 | --- | --- | --- | --- |
-| 48kHz 256pps q12 mono | q8 | 937kbps | 117.333 ms |
-| 48kHz 128pps q28 mono | q16 | 1.099mbps | 125.333 ms |
-| 48kHz 256pps q12 stereo | q8 | 1.63mbps | 122.667 ms |
-| 48kHz 128pps q28 stereo | q16 | 1.717mbps | 128.000 ms |
+| 48kHz 256pps q4 mono | q4 | 937kbps | 48.000 ms |
+| 48kHz 128pps q4 mono | q6 | 1.099mbps | 37.334 ms |
+| 48kHz 64pps q4 mono | q20 | 1.422mbps | 41.333 ms |
+| 48kHz 256pps q4 stereo | q4 | 1.63mbps | 58.667 ms |
+| 48kHz 128pps q8 stereo | q6 | 1.717mbps | 45.333 ms |
+| 96kHz 256pps q6 mono | q10 | 1.717mbps | 37.333 ms |
+| 96kHz 128pps q20 mono | q12 | 2.189mbps | 34.667 ms |
+| 96kHz 256pps q10 stereo | q10 | ???mbps | 45.333 ms |
+| 96kHz 128pps q20 stereo | q14 | ???mbps | 36.000 ms |
 
 [[images/stratford-surrey.png]]
 
