@@ -1,4 +1,4 @@
-## London <-> Surrey
+## London <-> Surrey*
 
 [[images/stratford-surrey.png]]
 
@@ -17,7 +17,7 @@ RPi 4 dummy soundcard
 
 *This was the only setting which produced good audio quality. Anything in stereo returned audio which was tuned down by a semitone and pretty doomy. Anything at 128pps had regular glitches. This would seem to be because all higher settings require more upload bandwidth than this network can provide. This has become our benchmark for "bad ISP".*
 
-## Manchester <-> Surrey
+## Manchester <-> Surrey*
 
 [[images/manchester_surrey_manchester.png]]
 
@@ -38,7 +38,7 @@ RPi 4 dummy soundcard
 | 48kHz 256pps q4 stereo | q4 | 1.63mbps | 58.667 ms |
 | 48kHz 128pps q8 stereo | q6 | 1.717mbps | 45.333 ms |
 
-## London <-> Surrey
+## London <-> Surrey*
 
 [[images/stratford-surrey.png]]
 
@@ -92,3 +92,4 @@ RPi 4 + hifiberry DAC + ADC
 | RPi 4 + hifiberry DAC + ADC | 96kHz 64pps q2 mono | 2.836mbps | 2.667 ms |
 | RPi 4 + hifiberry DAC + ADC | 96kHz 32pps q2 mono | 2.976mbps | 1.333 ms |
 
+*the reason all these trips go to Surrey is that the server running our jacktrip hub is there....
