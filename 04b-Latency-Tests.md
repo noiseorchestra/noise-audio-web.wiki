@@ -25,8 +25,8 @@ Round trip: 434 miles
 
 Virgin ADSL Broadband \
 Ethernet \
-Upload speed: ??? \
-Download speed: ???
+Upload speed: 9.9mbps \
+Download speed: 73mbps
 
 RPi 4 dummy soundcard
 
