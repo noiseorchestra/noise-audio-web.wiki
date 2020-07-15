@@ -12,7 +12,7 @@ RPi 4 + hifiberry DAC + ADC
 
 *[all tests run with queue value of 2]*
 
-| client device | jacktrip settings | stream size | latency |
+| client device | jacktrip settings | latency |
 | --- | --- | --- |
 | RPi 4 + pisound | 48kHz 256pps q2 mono | 21.334 ms |
 | RPi 4 + pisound | 48kHz 128pps q2 mono | 13.333 ms |
