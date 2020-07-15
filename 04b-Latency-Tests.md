@@ -36,12 +36,12 @@ RPi 4 + hifiberry DAC + ADC
 48kHz 256pps mono: 937kbps \
 48kHz 128pps mono: 1.099mbps \
 48kHz 64pps mono: 1.422mbps \
-48kHz 32pps mono: 2.066mbps \
+48kHz 32pps mono: 2.066mbps
 
 96kHz 256pps mono: 1.717mbps \
 96kHz 128pps mono: 2.189mbps \
 96kHz 64pps mono: 2.836mbps \
-96kHz 32pps mono: 2.976mbps \
+96kHz 32pps mono: 2.976mbps
 
 48kHz 256pps stereo: 1.630mbps \
 48kHz 128pps stereo: 1.717mbps \
@@ -115,11 +115,9 @@ RPi 4 dummy soundcard
 When I first started using jacktrip I was getting some regular clicking and other strange audio defects. After replacing my ethernet cable as well as the cable connecting my router to the BT socket the signal improved greatly. It's definitely worth replacing all cables as a first step if you're experiencing problems with your connection. The images below show a ping test before and after replacing the cables. As you can see the first set with old cables show lots of erratic ping responses, each of these would be audible as an audio glitch when using jacktrip.
 
 #### Old / defective ethernet cables
-[[images/before-bandwidth.png]]
 [[images/before-ping-manchester.png]]
 [[images/before-ping-london.png]]
 
 #### New ethernet cables
-[[images/before-bandwidth.png]]
-[[images/before-ping-manchester.png]]
-[[images/before-ping-london.png]]
+[[images/after-ping-manchester.png]]
+[[images/after-ping-london.png]]
