@@ -112,10 +112,9 @@ RPi 4 dummy soundcard
 
 When I first started using jacktrip I was getting some regular clicking and other strange audio defects. After replacing my ethernet cable as well as the cable connecting my router to the BT socket the signal improved greatly. It's definitely worth replacing all cables as a first step if you're experiencing problems with your connection. The images below show a ping test before and after replacing the cables. As you can see the first set with old cables show lots of erratic ping responses, each of these would be audible as an audio glitch when using jacktrip.
 
-#### Old / defective ethernet cables
+### Old / defective ethernet cables
 [[images/before-ping-manchester.png]]
-[[images/before-ping-london.png]]
 
-#### New ethernet cables
+### New ethernet cables
 [[images/after-ping-manchester.png]]
-[[images/after-ping-london.png]]
+
