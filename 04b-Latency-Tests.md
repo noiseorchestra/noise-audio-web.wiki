@@ -19,7 +19,7 @@ RPi 4 dummy soundcard
 
 ## Manchester <-> Surrey
 
-[[images/manchester-surrey.png]]
+[[images/manchester_surrey_manchester.png]]
 
 Round trip: 434 miles
 
