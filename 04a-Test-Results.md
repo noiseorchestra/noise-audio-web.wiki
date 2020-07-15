@@ -40,6 +40,7 @@ RPi 4 dummy soundcard
 client <-> Jacktrip hub server
 Round trip: 57 miles
 
+<<<<<<< HEAD
 EE 4G Router
 Ethernet
 Upload speed: ???kbps
@@ -86,3 +87,8 @@ RPi 4 + hifiberry DAC + ADC
 | RPi 4 + hifiberry DAC + ADC | 96kHz 128pps q2 mono | 2.189mbps | 6.667 ms |
 | RPi 4 + hifiberry DAC + ADC | 96kHz 64pps q2 mono | 2.836mbps | 2.667 ms |
 | RPi 4 + hifiberry DAC + ADC | 96kHz 32pps q2 mono | 2.976mbps | 1.333 ms |
+=======
+| Client Device | upload  download speed | jacktrip client settings | jacktrip server queue | mono stereo kHz | latency | audio quality |
+| --- | --- | --- | --- | --- | --- | --- |
+| RPi dummy audio driver | 0.9Mbps / 2.3Mbps | pps 256 queue 4 | queue 4 | mono 48kHz | 42.667 ms | good, no glitches |
+>>>>>>> 964cbd1f743debf775e6d1398c5f7cc9accb6448
