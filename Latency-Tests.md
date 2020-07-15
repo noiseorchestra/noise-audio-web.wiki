@@ -94,6 +94,10 @@ RPi 4 dummy soundcard
 | 48kHz 64pps q4 mono | q20 | 1.422mbps | 41.333 ms |
 | 48kHz 256pps q4 stereo | q4 | 1.63mbps | 58.667 ms |
 | 48kHz 128pps q8 stereo | q6 | 1.717mbps | 45.333 ms |
+| 96kHz 256pps q6 mono | q10 | 1.717mbps | 37.333 ms |
+| 96kHz 128pps q20 mono | q12 | 2.189mbps | 34.667 ms |
+| 96kHz 256pps q10 stereo | q10 | ???mbps | 45.333 ms |
+| 96kHz 128pps q20 stereo | q14 | ???mbps | 36.000 ms |
 
 ## London <-> Surrey*
 
