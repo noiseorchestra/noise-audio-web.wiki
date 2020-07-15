@@ -1,13 +1,13 @@
 ### LAN soundcard tests
-RPi + audio interface <-> RPi + dummy soundcard
+RPi + audio interface <-> RPi + dummy soundcard \
 Round trip: 0 miles
 
-Local Area Network
-Ethernet
-Upload speed: ???kbps
-Download speed: ???mbps
+Local Area Network \
+Ethernet \
+Upload speed: ???kbps \
+Download speed: ???mbps \
 
-RPi 4 + pisound
+RPi 4 + pisound \
 RPi 4 + hifiberry DAC + ADC
 
 *[all tests run with queue value of 2]*
