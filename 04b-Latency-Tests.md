@@ -1,5 +1,7 @@
 ## London <-> Surrey
 
+[[images/stratford-surrey.png]]
+
 Round trip: 57 miles
 
 EE ADSL Broadband \
@@ -16,6 +18,8 @@ RPi 4 dummy soundcard
 *This was the only setting which produced good audio quality. Anything in stereo returned audio which was tuned down by a semitone and pretty doomy. Anything at 128pps had regular glitches. This would seem to be because all higher settings require more upload bandwidth than this network can provide. This has become our benchmark for "bad ISP".*
 
 ## Manchester <-> Surrey
+
+[[images/stretford-surrey.png]]
 
 Round trip: 434 miles
 
