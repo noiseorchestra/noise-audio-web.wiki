@@ -2,7 +2,7 @@
 
 These tests are run on a local area network so aren't representative of latencies you could acheive aver the internet between remote locations. However it gives us an idea of the latency which will be produced at different settings and with different hardware before cross network latency is included. Comparing the pisound and hifiberry soundcards, it looks like they each have different optimal settings (pisound performs better at 96kHz, hifiberry at 48kHz), although overall the hifiberry seems to perform better.
 
-[[images/rpi-soundcards.png]]
+[[images/rpi-soundcards.jpg]]
 
 RPi + audio interface <-> RPi + dummy soundcard \
 Round trip: 0 miles
