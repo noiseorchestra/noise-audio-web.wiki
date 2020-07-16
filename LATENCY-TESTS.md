@@ -1,4 +1,4 @@
-# Local Are Network tests
+# Local Area Network tests
 
 [[images/rpi-soundcards.jpg]]
 
