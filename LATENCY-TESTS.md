@@ -55,6 +55,8 @@ These tests involve sending an audio signal from a client device to server which
 ## London (client) <-> Surrey (server)
 **Round trip: 57 miles**
 
+[[images/stratford-surrey.png]]
+
 **EE ADSL Broadband with ethernet connection \
 Upload speed: 980kbps \
 Download speed: 2.32mbps**
@@ -67,11 +69,11 @@ Download speed: 2.32mbps**
 
 *This was the only setting which produced good audio quality. Anything in stereo returned audio which was tuned down by a semitone and pretty doomy. Anything at 128pps had regular glitches. This would seem to be because all higher settings require more upload bandwidth than this network can provide. This has become our benchmark for "bad ISP".*
 
-[[images/stratford-surrey.png]]
-
 ## Manchester (client) <-> Surrey (server)
 
 **Round trip: 434 miles**
+
+[[images/manchester_surrey_manchester.png]]
 
 **Virgin ADSL Broadband with ethernet connection \
 Upload speed: 9.9mbps \
@@ -91,11 +93,11 @@ Download speed: 73mbps**
 | 96kHz 256pps q10 stereo | q10 | ???mbps | 45.333 ms |
 | 96kHz 128pps q20 stereo | q14 | ???mbps | 36.000 ms |
 
-[[images/manchester_surrey_manchester.png]]
-
 ## London (client) <-> Surrey (server)
 
 **Round trip: 57 miles**
+
+[[images/stratford-surrey.png]]
 
 **EE 4G Router with ethernet connection \
 Upload speed: ???kbps \
@@ -109,8 +111,6 @@ Download speed: ???mbps**
 | 48kHz 128pps q28 mono | q16 | 1.099mbps | 125.333 ms |
 | 48kHz 256pps q12 stereo | q8 | 1.63mbps | 122.667 ms |
 | 48kHz 128pps q28 stereo | q16 | 1.717mbps | 128.000 ms |
-
-[[images/stratford-surrey.png]]
 
 ## Ethernet cable comparison
 
