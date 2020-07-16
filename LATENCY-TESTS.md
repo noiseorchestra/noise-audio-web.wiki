@@ -1,4 +1,9 @@
-## LAN soundcard tests
+# Local Are Network tests
+
+[[images/rpi-soundcards.jpg]]
+
+## LAN soundcard latency tests
+
 **RPi + audio interface <-> RPi + dummy soundcard \
 Round trip: 0 miles**
 
@@ -28,8 +33,6 @@ These tests are run on a local area network and are for determining the latency 
 ## Stream size tests
 
 These measurements show how much data is transfered across the network at different settings. If your upload or download bandwidth is limited (because of infrastructure or your internet service provider (ISP)) then these numbers are important to figure out what settings will work for you (see below example of poor bandwidth connection).
-
-[[images/stream-size.png]]
 
 48kHz 256pps mono: 937kbps \
 48kHz 128pps mono: 1.099mbps \
