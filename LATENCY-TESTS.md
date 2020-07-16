@@ -112,8 +112,6 @@ Download speed: ???mbps**
 
 [[images/stratford-surrey.png]]
 
-*\*the reason all these trips go to Surrey is that the server running our jacktrip hub is there....*
-
 ## Ethernet cable comparison
 
 When I first started using jacktrip I was getting some regular clicking and other strange audio defects. After replacing my ethernet cable as well as the cable connecting my router to the BT socket the signal improved greatly. It's definitely worth replacing all cables as a first step if you're experiencing problems with your connection. The images below show a ping test before and after replacing the cables. As you can see the first set with old cables show lots of erratic ping responses, each of these would be audible as an audio glitch when using jacktrip.
