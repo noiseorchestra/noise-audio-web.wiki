@@ -25,8 +25,6 @@ These tests are run on a local area network and are for determining the latency 
 | RPi 4 + hifiberry DAC + ADC | 96kHz 64pps q2 mono | 2.667 ms |
 | RPi 4 + hifiberry DAC + ADC | 96kHz 32pps q2 mono | 1.333 ms |
 
-[[images/rpi-soundcards.jpg]]
-
 ## Stream size tests
 
 These measurements show how much data is transfered across the network at different settings. If your upload or download bandwidth is limited (because of infrastructure or your internet service provider (ISP)) then these numbers are important to figure out what settings will work for you (see below example of poor bandwidth connection).
